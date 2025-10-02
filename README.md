@@ -15,3 +15,10 @@ Incluye **frontend moderno**, **API REST**, autenticación con JWT y CRUD comple
 
 ## 📂 Estructura del proyecto
 
+Booking/
+├── BookingApi/ # Backend .NET 9 (API REST)
+│ └── README.md
+├── BookingWeb/ # Frontend React + Vite + Tailwind
+│ └── README.md
+└── README.md # Este archivo
+
